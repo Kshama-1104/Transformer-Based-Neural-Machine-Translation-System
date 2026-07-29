@@ -247,15 +247,6 @@ Possible upgrades for this project:
 
 ---
 
-# 👨‍💻 Author
-
-**Gagandeep Singh**
-
-Computer Science Student  
-Interested in **Artificial Intelligence, NLP, and Machine Learning**
-
----
-
 # 📜 License
 
 This project is **open-source and available for educational purposes.**
